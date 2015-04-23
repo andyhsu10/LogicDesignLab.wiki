@@ -14,14 +14,14 @@
 
 ## Index
 1. [Introduction to Verilog HDL] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-1)
-2. FPGA Emulation
-3. Counters
-4. Shift Registers
-5. Stop Watches
-6. Simple Calculator
-7. Electronic Clock I(Time Display)
-8. Electronic Clock II(Multi-functions)
-9. Speaker
-10. Electronic Organ
-11. LCD Display (1)
-12. LCD Display (2)
+2. [FPGA Emulation] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-2)
+3. [Counters] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-3)
+4. [Shift Registers] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-4)
+5. [Stop Watches] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-5)
+6. [Simple Calculator] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-6)
+7. [Electronic Clock I(Time Display)] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-7)
+8. [Electronic Clock II(Multi-functions)] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-8)
+9. [Speaker] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-9)
+10. [Electronic Organ] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-10)
+11. [LCD Display (1)] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-11)
+12. [LCD Display (2)] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-12)
