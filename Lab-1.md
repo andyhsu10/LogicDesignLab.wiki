@@ -4,8 +4,10 @@
 ## Objective
 * Review fundamental logic components.
 * Introduce Verilog HDL modeling and verification.
+
 ## Prerequisite
 * Fundamentals of logic gates.
+
 ## Experiments
 1. Design and implement a full adder. (`s+cout=x+y+cin`)
     1. Write the logic equation.
