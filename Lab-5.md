@@ -29,7 +29,7 @@ pause/start function.
 2. The same function as Exp. 1. Instead of using two push buttons for reset/pause/start, try
 to use just one push button to finish the design. (Hint: You can press the push button
 longer to represent the reset)
-3. (Bonus) Use two push buttons to control a multi-function stop timer (mode selection, reset,
+3. **(Bonus)** Use two push buttons to control a multi-function stop timer (mode selection, reset,
 start, stop). The stop timer has two modes: 30-second/1-minute countdown. When being
 reset, the seven-segment display shows the digits 30/1:00. When the timer counts to 0, it
 will stop.
