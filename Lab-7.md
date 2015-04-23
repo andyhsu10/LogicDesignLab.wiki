@@ -1,4 +1,4 @@
-# Electronic Clock I(Time Display)
+# Electronic Clock I (Time Display)
 * Due Date: 2015.05.08 Fri.
 
 ## Objective
