@@ -7,9 +7,9 @@
 * Spring, 2015
 
 ## Grading
-- Experiments: 70%
-- Final project: 20%
-- Final exam: 10%
+– Experiments: 70%  
+– Final Project: 20%  
+– Final Exam: 10%  
 
 ## Index
 1. Introduction to Verilog HDL
