@@ -1,5 +1,5 @@
 ## [Home Page] (https://github.com/andyhsu10/LogicDesignLab/wiki)
-## [Index] (https://github.com/andyhsu10/LogicDesignLab/wiki #index)
+## Index
 1. [Introduction to Verilog HDL] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-1)
 2. [FPGA Emulation] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-2)
 3. [Counters] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-3)
