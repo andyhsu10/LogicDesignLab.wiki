@@ -31,4 +31,4 @@ display on the seven-segment display.
     3. Combine the above two together.
 3. Construct a 2-digit BCD up counter (from 00 to 99) using exp2 as a building block. Use the
 divided clock as the clock frequency and display on the seven-segment display.
-4. (Bonus) Construct a 30 seconds count down timer (stop at 00).
+4. **(Bonus)** Construct a 30 seconds count down timer (stop at 00).
