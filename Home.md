@@ -1,4 +1,5 @@
 # Logic Design Laboratory
+* Department of Electrical Engineering, National Tsing Hua University, Taiwan
 * Class No.: EE223001
 * Credits: 2
 * Instructor: Prof. Hsi-Pin Ma
