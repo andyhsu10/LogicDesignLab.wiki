@@ -16,7 +16,7 @@
     * Day (Jan/March/May/July/Aug/Oct/Dec: 1-31, Feb: 28, Apr/June/Sept/Nov: 30)
     * Month (1-12)
     * Year (00-99)  
-   Implement the following functions:
+ Implement the following functions:  
     1. Month-Day function display in the 4 14-segment displays.
     2. Combine the Year and 1.1 to finish a Year-Month-Day timer, and use one DIP switch
        to select the display of Year (2 14SD) or Month-Day (4 14SD).
