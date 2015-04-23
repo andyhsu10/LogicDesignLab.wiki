@@ -1,0 +1,26 @@
+# Logic Design Laboratory
+* Class No.: EE223001
+* Credits: 2
+* Instructor: Prof. Hsi-Pin Ma
+* TA Hours: 7-9pm on Thursday
+* Software: Xilinx ISE webpack
+* Spring, 2015
+
+## Grading
+– Experiments: 70%
+– Final project: 20%
+– Final exam: 10%
+
+## Index
+1. Introduction to Verilog HDL
+2. FPGA Emulation
+3. Counters
+4. Shift Registers
+5. Stop Watches
+6. Simple Calculator
+7. Electronic Clock I(Time Display)
+8. Electronic Clock II(Multi-functions)
+9. Speaker
+10. Electronic Organ
+11. LCD Display (1)
+12. LCD Display (2)
