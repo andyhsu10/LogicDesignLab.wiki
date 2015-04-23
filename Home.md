@@ -13,7 +13,7 @@
 – Final Exam: 10%  
 
 ## Index
-1. Introduction to Verilog HDL
+1. [Introduction to Verilog HDL] (https://github.com/andyhsu10/LogicDesignLab/wiki/Lab-1)
 2. FPGA Emulation
 3. Counters
 4. Shift Registers
